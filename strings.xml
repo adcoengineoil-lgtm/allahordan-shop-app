@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ===== EDIT THESE ===== -->
+    <!-- Your store address. Must start with https:// -->
+    <string name="store_url" translatable="false">https://REPLACE-WITH-YOUR-STORE-URL</string>
+    <!-- Optional: an https endpoint that receives {"token":"...","platform":"android"} by POST. -->
+    <string name="token_register_url" translatable="false"></string>
+    <!-- Optional: FCM topic to join. EVERY install joins it, so leave empty if customers use this app. -->
+    <string name="fcm_topic" translatable="false"></string>
+
+    <string name="app_name">Allahordan Shop</string>
+    <string name="channel_general_id" translatable="false">shop_general</string>
+    <string name="channel_general_name">Shop notifications</string>
+    <string name="channel_calls_name">Urgent order alerts</string>
+    <string name="channel_ongoing_name">Alert in progress</string>
+
+    <string name="incoming_alert">Incoming urgent alert</string>
+    <string name="answer">Answer</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="missed_alert">Missed urgent alert</string>
+    <string name="replaced_alert">A newer alert replaced an earlier one.</string>
+
+    <string name="load_error">Could not load the store. Check your internet connection.</string>
+    <string name="server_error">The store is not responding (error %1$d). Try again shortly.</string>
+    <string name="store_not_configured">Store address not set. Edit store_url in app/src/main/res/values/strings.xml and rebuild.</string>
+    <string name="retry">Retry</string>
+
+    <string name="menu_refresh">Refresh</string>
+    <string name="menu_alert_settings">App permission settings</string>
+    <string name="menu_copy_token">Copy device token</string>
+    <string name="menu_test_alert">Test urgent alert</string>
+    <string name="test_alert_scheduled">Test alert in 10 seconds. You can lock the phone now.</string>
+    <string name="test_alert_title">Urgent order</string>
+    <string name="test_alert_body">This is a test alert.</string>
+
+    <string name="download_started">Download started</string>
+    <string name="download_failed">Download failed</string>
+    <string name="download_unsupported">This type of download is not supported in the app.</string>
+    <string name="no_app_found">No app can open this.</string>
+    <string name="token_copied">Device token copied</string>
+    <string name="firebase_not_configured">No device token yet. Check google-services.json and your connection.</string>
+    <string name="notifications_denied">Notifications are off, so urgent alerts will not appear.</string>
+
+    <string name="full_screen_title">Allow full-screen alerts</string>
+    <string name="full_screen_message">To show urgent orders over the lock screen, allow full-screen notifications for this app.</string>
+    <string name="open_settings">Open settings</string>
+    <string name="later">Later</string>
+</resources>

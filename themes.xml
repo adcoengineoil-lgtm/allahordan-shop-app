@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#0B6B4F</color>
+    <color name="brand_dark">#064433</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_dark">#1F2933</color>
+    <color name="call_background">#10201B</color>
+    <color name="call_muted">#B7CCC4</color>
+    <color name="answer_green">#1E9E5A</color>
+    <color name="dismiss_red">#D64545</color>
+
+    <style name="Theme.AllahordanShop" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand</item>
+        <item name="colorPrimaryDark">@color/brand_dark</item>
+        <item name="colorAccent">@color/brand</item>
+    </style>
+
+    <style name="Theme.AllahordanShop.Call">
+        <item name="android:windowBackground">@color/call_background</item>
+        <item name="android:statusBarColor">@color/call_background</item>
+        <item name="android:navigationBarColor">@color/call_background</item>
+    </style>
+</resources>
